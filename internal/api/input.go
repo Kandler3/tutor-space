@@ -7,6 +7,7 @@ import (
 	"io"
 	"mime"
 	"net/http"
+	"reflect"
 	"regexp"
 	"strings"
 	"unicode"
@@ -96,13 +97,10 @@ func readJSON(w http.ResponseWriter, r *http.Request, target any) bool {
 }
 
 func canonicalObject(body []byte, target any) bool {
-	allowed := map[string]bool{"login": true, "password": true}
-	switch target.(type) {
-	case *registerInput:
-		allowed["name"], allowed["role"] = true, true
-	case *loginInput:
-	default:
-		return false
+	allowed := make(map[string]bool)
+	typ := reflect.TypeOf(target).Elem()
+	for i := 0; i < typ.NumField(); i++ {
+		allowed[typ.Field(i).Tag.Get("json")] = true
 	}
 	decoder := json.NewDecoder(bytes.NewReader(body))
 	start, err := decoder.Token()
