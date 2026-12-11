@@ -1,0 +1,278 @@
+{
+  "scanner": "OWASP ZAP 2.17.1",
+  "mode": "passive, authenticated synthetic tutor and student workflows",
+  "sites": [
+    "http://api2:8080",
+    "http://api:8080"
+  ],
+  "requests": [
+    {
+      "method": "DELETE",
+      "path": "bookings/{id}",
+      "authenticated": true,
+      "status": 200,
+      "count": 3
+    },
+    {
+      "method": "DELETE",
+      "path": "bookings/{id}",
+      "authenticated": true,
+      "status": 404,
+      "count": 1
+    },
+    {
+      "method": "DELETE",
+      "path": "links/{id}",
+      "authenticated": true,
+      "status": 200,
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "path": "bookings",
+      "authenticated": true,
+      "status": 200,
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "path": "homework",
+      "authenticated": true,
+      "status": 200,
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "path": "homework/{id}",
+      "authenticated": true,
+      "status": 200,
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "path": "homework/{id}",
+      "authenticated": true,
+      "status": 404,
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "path": "links",
+      "authenticated": true,
+      "status": 200,
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "path": "slots",
+      "authenticated": true,
+      "status": 200,
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "path": "homework",
+      "authenticated": true,
+      "status": 201,
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "path": "homework",
+      "authenticated": true,
+      "status": 403,
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "path": "homework/{id}/grade",
+      "authenticated": true,
+      "status": 200,
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "path": "homework/{id}/grade",
+      "authenticated": true,
+      "status": 403,
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "path": "homework/{id}/grade",
+      "authenticated": true,
+      "status": 409,
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "path": "links",
+      "authenticated": true,
+      "status": 201,
+      "count": 5
+    },
+    {
+      "method": "POST",
+      "path": "links/{id}/accept",
+      "authenticated": true,
+      "status": 200,
+      "count": 5
+    },
+    {
+      "method": "POST",
+      "path": "links/{id}/accept",
+      "authenticated": true,
+      "status": 404,
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "path": "login",
+      "authenticated": false,
+      "status": 200,
+      "count": 10
+    },
+    {
+      "method": "POST",
+      "path": "register",
+      "authenticated": false,
+      "status": 201,
+      "count": 10
+    },
+    {
+      "method": "POST",
+      "path": "slots",
+      "authenticated": true,
+      "status": 201,
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "path": "slots",
+      "authenticated": true,
+      "status": 409,
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "path": "slots/{id}/book",
+      "authenticated": true,
+      "status": 201,
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "path": "slots/{id}/book",
+      "authenticated": true,
+      "status": 403,
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "path": "slots/{id}/book",
+      "authenticated": true,
+      "status": 409,
+      "count": 1
+    },
+    {
+      "method": "PUT",
+      "path": "homework/{id}/solution",
+      "authenticated": true,
+      "status": 200,
+      "count": 3
+    },
+    {
+      "method": "PUT",
+      "path": "homework/{id}/solution",
+      "authenticated": true,
+      "status": 404,
+      "count": 1
+    },
+    {
+      "method": "PUT",
+      "path": "homework/{id}/solution",
+      "authenticated": true,
+      "status": 409,
+      "count": 2
+    }
+  ],
+  "alerts": [
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10112",
+      "name": "Session Management Response Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "method": "POST",
+      "url": "http://api:8080/api/login"
+    }
+  ]
+}
