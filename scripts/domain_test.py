@@ -84,6 +84,26 @@ class DomainTest(unittest.TestCase):
         rows = self.call(200, "GET", "bookings", self.tutor, instance=1)
         self.assertEqual([r["id"] for r in rows if not r["cancelled"]], [new["id"]])
         self.assertNotIn(slot, [r["id"] for r in self.call(200, "GET", "slots", remaining)])
+        links = self.call(200, "GET", "links", remaining)
+        self.call(200, "DELETE", "links/" + links[0]["id"], remaining)
+        self.call(200, "DELETE", "bookings/" + new["id"], remaining)
+        self.call(403, "POST", book, remaining)
+
+
+    def test_concurrent_review_and_replacement(self):
+        self.accept(self.link, self.student)
+        item = self.call(201, "POST", "homework", self.tutor, {
+            "student_id": self.student_id, "description": "Review", "due_at": "2027-01-15T12:00:00Z"})
+        hw = "homework/" + item["id"]
+        first = self.call(200, "PUT", hw + "/solution", self.student, {"text": "first"})
+        grade = {"revision": first["revision"], "grade": 0, "comment": "Reviewed first"}
+        reviewed, replaced = self.race(
+            lambda: request("POST", hw + "/grade", self.tutor, grade),
+            lambda: request("PUT", hw + "/solution", self.student, {"text": "second"}, instance=1))
+        self.assertCountEqual([reviewed[0], replaced[0]], [200, 409])
+        final = self.call(200, "GET", hw, self.student)
+        expected = ("first", 1, 0) if reviewed[0] == 200 else ("second", 2, None)
+        self.assertEqual((final["solution"], final["revision"], final["grade"]), expected)
 
     def test_submission_revision_and_link_history(self):
         body = {"student_id": self.student_id, "description": "Explain the solution", "due_at": "2020-01-01T00:00:00Z"}
