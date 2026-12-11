@@ -1,0 +1,14 @@
+ tested_bookings | cancelled
+-----------------+-----------
+               4 |         4
+(1 row)
+
+ overbooked_slots
+------------------
+                0
+(1 row)
+
+ final_reviews | reviews_without_submission
+---------------+----------------------------
+             3 |                          0
+(1 row)

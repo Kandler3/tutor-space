@@ -1,0 +1,766 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:a877e00c-b95d-442c-8a85-f66c10054b70",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-11T17:40:27+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.74.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "17178fbb-b4e0-49ab-b529-ec0b719784f3",
+      "type": "container",
+      "name": "/candidate.tar",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:b299838fa70c2bf803094fec799ee3e75d5542ed058003eafda0e66fea7718e1"
+        },
+        {
+          "name": "aquasecurity:trivy:Reference",
+          "value": "tutorspace:public-b0f49e9"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoTag",
+          "value": "tutorspace:public-b0f49e9"
+        },
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        },
+        {
+          "name": "aquasecurity:trivy:Size",
+          "value": "31900672"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "02225378-2011-4729-8cf8-0509f3c09a55",
+      "type": "application",
+      "name": "server",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "0616fb5e-9654-4fc3-b8df-192ac114f679",
+      "type": "library",
+      "name": "github.com/jackc/pgpassfile",
+      "version": "v1.0.0",
+      "purl": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgpassfile@v1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "21f5b994-92ea-403a-9fcb-e49d9383853b",
+      "type": "library",
+      "name": "golang.org/x/text",
+      "version": "v0.42.0",
+      "purl": "pkg:golang/golang.org/x/text@v0.42.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/text@v0.42.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "29dd4621-7d6e-4648-8c87-4f7dc88b2771",
+      "type": "library",
+      "name": "github.com/jackc/puddle/v2",
+      "version": "v2.2.2",
+      "purl": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/puddle/v2@v2.2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4ba8e11c-906c-407d-945e-cffdd0b80f23",
+      "type": "library",
+      "name": "github.com/Kandler3/tutor-space",
+      "purl": "pkg:golang/github.com/kandler3/tutor-space",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/Kandler3/tutor-space"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "574322a0-f168-4b80-8d5c-c4dc5ba941e7",
+      "type": "library",
+      "name": "golang.org/x/sync",
+      "version": "v0.23.0",
+      "purl": "pkg:golang/golang.org/x/sync@v0.23.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/sync@v0.23.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5e464f9c-2e07-492d-856f-31973728386d",
+      "type": "library",
+      "name": "golang.org/x/text",
+      "version": "v0.42.0",
+      "purl": "pkg:golang/golang.org/x/text@v0.42.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/text@v0.42.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "724a75ae-7e3e-4213-a0a6-7fd681d566d0",
+      "type": "library",
+      "name": "github.com/jackc/pgx/v5",
+      "version": "v5.11.0",
+      "purl": "pkg:golang/github.com/jackc/pgx/v5@v5.11.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgx/v5@v5.11.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7bf2c138-9534-4f82-aa39-8cfdae0a9201",
+      "type": "library",
+      "name": "github.com/jackc/pgpassfile",
+      "version": "v1.0.0",
+      "purl": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgpassfile@v1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "811e5966-9dd4-4000-b9ea-9a7fabc80172",
+      "type": "library",
+      "name": "stdlib",
+      "version": "v1.27.5",
+      "purl": "pkg:golang/stdlib@v1.27.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "stdlib@v1.27.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8610f8f4-9717-4f21-8479-dc8fd13d9ed4",
+      "type": "library",
+      "name": "github.com/jackc/puddle/v2",
+      "version": "v2.2.2",
+      "purl": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/puddle/v2@v2.2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "8d9a4468-6c45-4dab-88dd-eafc24e51cdd",
+      "type": "library",
+      "name": "golang.org/x/sync",
+      "version": "v0.23.0",
+      "purl": "pkg:golang/golang.org/x/sync@v0.23.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/sync@v0.23.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ac948b74-dc44-4b23-8549-96e0336f47ec",
+      "type": "library",
+      "name": "github.com/jackc/pgservicefile",
+      "version": "v0.0.0-20240606120523-5a60cdf6a761",
+      "purl": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "baea2c17-bc96-47c8-bf98-83bf4ce96613",
+      "type": "library",
+      "name": "github.com/jackc/pgx/v5",
+      "version": "v5.11.0",
+      "purl": "pkg:golang/github.com/jackc/pgx/v5@v5.11.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgx/v5@v5.11.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "dc1e8b82-b22f-4551-9723-2bdcf201337f",
+      "type": "application",
+      "name": "migrate",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ddf0228a-bd3e-48b9-8cc4-ef3783e88187",
+      "type": "library",
+      "name": "github.com/Kandler3/tutor-space",
+      "purl": "pkg:golang/github.com/kandler3/tutor-space",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/Kandler3/tutor-space"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e23f7bb1-803d-4cdf-81aa-3c1ac36fec48",
+      "type": "library",
+      "name": "github.com/jackc/pgservicefile",
+      "version": "v0.0.0-20240606120523-5a60cdf6a761",
+      "purl": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ef7870ef-e6d5-4bfa-b3f2-f25293899b90",
+      "type": "library",
+      "name": "stdlib",
+      "version": "v1.27.5",
+      "purl": "pkg:golang/stdlib@v1.27.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "stdlib@v1.27.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/github.com/mfridman/interpolate@v0.0.2",
+      "type": "library",
+      "name": "github.com/mfridman/interpolate",
+      "version": "v0.0.2",
+      "purl": "pkg:golang/github.com/mfridman/interpolate@v0.0.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/mfridman/interpolate@v0.0.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/github.com/pressly/goose/v3@v3.28.0",
+      "type": "library",
+      "name": "github.com/pressly/goose/v3",
+      "version": "v3.28.0",
+      "purl": "pkg:golang/github.com/pressly/goose/v3@v3.28.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/pressly/goose/v3@v3.28.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/github.com/sethvargo/go-retry@v0.4.0",
+      "type": "library",
+      "name": "github.com/sethvargo/go-retry",
+      "version": "v0.4.0",
+      "purl": "pkg:golang/github.com/sethvargo/go-retry@v0.4.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/sethvargo/go-retry@v0.4.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "type": "library",
+      "name": "go.uber.org/multierr",
+      "version": "v1.11.0",
+      "purl": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "go.uber.org/multierr@v1.11.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/golang.org/x/crypto@v0.57.0",
+      "type": "library",
+      "name": "golang.org/x/crypto",
+      "version": "v0.57.0",
+      "purl": "pkg:golang/golang.org/x/crypto@v0.57.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/crypto@v0.57.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/golang.org/x/sys@v0.48.0",
+      "type": "library",
+      "name": "golang.org/x/sys",
+      "version": "v0.48.0",
+      "purl": "pkg:golang/golang.org/x/sys@v0.48.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/sys@v0.48.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "02225378-2011-4729-8cf8-0509f3c09a55",
+      "dependsOn": [
+        "4ba8e11c-906c-407d-945e-cffdd0b80f23"
+      ]
+    },
+    {
+      "ref": "0616fb5e-9654-4fc3-b8df-192ac114f679",
+      "dependsOn": []
+    },
+    {
+      "ref": "17178fbb-b4e0-49ab-b529-ec0b719784f3",
+      "dependsOn": [
+        "02225378-2011-4729-8cf8-0509f3c09a55",
+        "dc1e8b82-b22f-4551-9723-2bdcf201337f"
+      ]
+    },
+    {
+      "ref": "21f5b994-92ea-403a-9fcb-e49d9383853b",
+      "dependsOn": []
+    },
+    {
+      "ref": "29dd4621-7d6e-4648-8c87-4f7dc88b2771",
+      "dependsOn": []
+    },
+    {
+      "ref": "4ba8e11c-906c-407d-945e-cffdd0b80f23",
+      "dependsOn": [
+        "21f5b994-92ea-403a-9fcb-e49d9383853b",
+        "724a75ae-7e3e-4213-a0a6-7fd681d566d0",
+        "7bf2c138-9534-4f82-aa39-8cfdae0a9201",
+        "811e5966-9dd4-4000-b9ea-9a7fabc80172",
+        "8610f8f4-9717-4f21-8479-dc8fd13d9ed4",
+        "8d9a4468-6c45-4dab-88dd-eafc24e51cdd",
+        "ac948b74-dc44-4b23-8549-96e0336f47ec",
+        "pkg:golang/golang.org/x/crypto@v0.57.0",
+        "pkg:golang/golang.org/x/sys@v0.48.0"
+      ]
+    },
+    {
+      "ref": "574322a0-f168-4b80-8d5c-c4dc5ba941e7",
+      "dependsOn": []
+    },
+    {
+      "ref": "5e464f9c-2e07-492d-856f-31973728386d",
+      "dependsOn": []
+    },
+    {
+      "ref": "724a75ae-7e3e-4213-a0a6-7fd681d566d0",
+      "dependsOn": []
+    },
+    {
+      "ref": "7bf2c138-9534-4f82-aa39-8cfdae0a9201",
+      "dependsOn": []
+    },
+    {
+      "ref": "811e5966-9dd4-4000-b9ea-9a7fabc80172",
+      "dependsOn": []
+    },
+    {
+      "ref": "8610f8f4-9717-4f21-8479-dc8fd13d9ed4",
+      "dependsOn": []
+    },
+    {
+      "ref": "8d9a4468-6c45-4dab-88dd-eafc24e51cdd",
+      "dependsOn": []
+    },
+    {
+      "ref": "ac948b74-dc44-4b23-8549-96e0336f47ec",
+      "dependsOn": []
+    },
+    {
+      "ref": "baea2c17-bc96-47c8-bf98-83bf4ce96613",
+      "dependsOn": []
+    },
+    {
+      "ref": "dc1e8b82-b22f-4551-9723-2bdcf201337f",
+      "dependsOn": [
+        "ddf0228a-bd3e-48b9-8cc4-ef3783e88187"
+      ]
+    },
+    {
+      "ref": "ddf0228a-bd3e-48b9-8cc4-ef3783e88187",
+      "dependsOn": [
+        "0616fb5e-9654-4fc3-b8df-192ac114f679",
+        "29dd4621-7d6e-4648-8c87-4f7dc88b2771",
+        "574322a0-f168-4b80-8d5c-c4dc5ba941e7",
+        "5e464f9c-2e07-492d-856f-31973728386d",
+        "baea2c17-bc96-47c8-bf98-83bf4ce96613",
+        "e23f7bb1-803d-4cdf-81aa-3c1ac36fec48",
+        "ef7870ef-e6d5-4bfa-b3f2-f25293899b90",
+        "pkg:golang/github.com/mfridman/interpolate@v0.0.2",
+        "pkg:golang/github.com/pressly/goose/v3@v3.28.0",
+        "pkg:golang/github.com/sethvargo/go-retry@v0.4.0",
+        "pkg:golang/go.uber.org/multierr@v1.11.0"
+      ]
+    },
+    {
+      "ref": "e23f7bb1-803d-4cdf-81aa-3c1ac36fec48",
+      "dependsOn": []
+    },
+    {
+      "ref": "ef7870ef-e6d5-4bfa-b3f2-f25293899b90",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:golang/github.com/mfridman/interpolate@v0.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:golang/github.com/pressly/goose/v3@v3.28.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:golang/github.com/sethvargo/go-retry@v0.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:golang/golang.org/x/crypto@v0.57.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:golang/golang.org/x/sys@v0.48.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

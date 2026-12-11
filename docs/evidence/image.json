@@ -1,0 +1,452 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.74.0"
+  },
+  "ReportID": "01a26631-234d-7a63-a167-8162c959cfaa",
+  "CreatedAt": "2026-12-11T17:40:26.061682903Z",
+  "ArtifactID": "sha256:1d1fd67ad1f74c99a669b74eadde02bda08554bea2c73641a9f9c8de129ea3b1",
+  "ArtifactName": "/candidate.tar",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "Size": 31900672,
+    "ImageID": "sha256:b299838fa70c2bf803094fec799ee3e75d5542ed058003eafda0e66fea7718e1",
+    "DiffIDs": [
+      "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+    ],
+    "RepoTags": [
+      "tutorspace:public-b0f49e9"
+    ],
+    "Reference": "tutorspace:public-b0f49e9",
+    "ImageConfig": {
+      "architecture": "amd64",
+      "created": "2026-12-11T17:39:56.798470016Z",
+      "history": [
+        {
+          "created": "2026-12-11T17:39:56.798470016Z",
+          "created_by": "COPY /out/ / # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-11T17:39:56.798470016Z",
+          "created_by": "USER 65532:65532",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-11T17:39:56.798470016Z",
+          "created_by": "CMD [\"/server\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        }
+      ],
+      "os": "linux",
+      "rootfs": {
+        "type": "layers",
+        "diff_ids": [
+          "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+        ]
+      },
+      "config": {
+        "Cmd": [
+          "/server"
+        ],
+        "Env": [
+          "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+        ],
+        "User": "65532:65532",
+        "WorkingDir": "/",
+        "ArgsEscaped": true
+      }
+    },
+    "Layers": [
+      {
+        "Size": 31900672,
+        "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+        "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+      }
+    ]
+  },
+  "Results": [
+    {
+      "Target": "migrate",
+      "Class": "lang-pkgs",
+      "Type": "gobinary",
+      "Packages": [
+        {
+          "ID": "github.com/Kandler3/tutor-space",
+          "Name": "github.com/Kandler3/tutor-space",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/kandler3/tutor-space",
+            "UID": "54fbb8f5145770b2"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/jackc/pgpassfile@v1.0.0",
+            "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+            "github.com/jackc/pgx/v5@v5.11.0",
+            "github.com/jackc/puddle/v2@v2.2.2",
+            "github.com/mfridman/interpolate@v0.0.2",
+            "github.com/pressly/goose/v3@v3.28.0",
+            "github.com/sethvargo/go-retry@v0.4.0",
+            "go.uber.org/multierr@v1.11.0",
+            "golang.org/x/sync@v0.23.0",
+            "golang.org/x/text@v0.42.0",
+            "stdlib@v1.27.5"
+          ],
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "stdlib@v1.27.5",
+          "Name": "stdlib",
+          "Identifier": {
+            "PURL": "pkg:golang/stdlib@v1.27.5",
+            "UID": "f8fa0426e16c0cbb"
+          },
+          "Version": "v1.27.5",
+          "Relationship": "direct",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/pgpassfile@v1.0.0",
+          "Name": "github.com/jackc/pgpassfile",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+            "UID": "39f1e045286d7b0"
+          },
+          "Version": "v1.0.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+          "Name": "github.com/jackc/pgservicefile",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+            "UID": "552b9a227fb660c5"
+          },
+          "Version": "v0.0.0-20240606120523-5a60cdf6a761",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/pgx/v5@v5.11.0",
+          "Name": "github.com/jackc/pgx/v5",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/pgx/v5@v5.11.0",
+            "UID": "f0618af6a188e25e"
+          },
+          "Version": "v5.11.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/puddle/v2@v2.2.2",
+          "Name": "github.com/jackc/puddle/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+            "UID": "668f602638e612f"
+          },
+          "Version": "v2.2.2",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/mfridman/interpolate@v0.0.2",
+          "Name": "github.com/mfridman/interpolate",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mfridman/interpolate@v0.0.2",
+            "UID": "66fb76792cb3f981"
+          },
+          "Version": "v0.0.2",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/pressly/goose/v3@v3.28.0",
+          "Name": "github.com/pressly/goose/v3",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pressly/goose/v3@v3.28.0",
+            "UID": "1090f4db86ad869d"
+          },
+          "Version": "v3.28.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/sethvargo/go-retry@v0.4.0",
+          "Name": "github.com/sethvargo/go-retry",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/sethvargo/go-retry@v0.4.0",
+            "UID": "d5bf9574c4254ffb"
+          },
+          "Version": "v0.4.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "go.uber.org/multierr@v1.11.0",
+          "Name": "go.uber.org/multierr",
+          "Identifier": {
+            "PURL": "pkg:golang/go.uber.org/multierr@v1.11.0",
+            "UID": "213ced7177ea4b19"
+          },
+          "Version": "v1.11.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "golang.org/x/sync@v0.23.0",
+          "Name": "golang.org/x/sync",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sync@v0.23.0",
+            "UID": "c936b269d85c27de"
+          },
+          "Version": "v0.23.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "golang.org/x/text@v0.42.0",
+          "Name": "golang.org/x/text",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/text@v0.42.0",
+            "UID": "9a5735688923a203"
+          },
+          "Version": "v0.42.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        }
+      ]
+    },
+    {
+      "Target": "server",
+      "Class": "lang-pkgs",
+      "Type": "gobinary",
+      "Packages": [
+        {
+          "ID": "github.com/Kandler3/tutor-space",
+          "Name": "github.com/Kandler3/tutor-space",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/kandler3/tutor-space",
+            "UID": "d2a963b796f9f3cd"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/jackc/pgpassfile@v1.0.0",
+            "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+            "github.com/jackc/pgx/v5@v5.11.0",
+            "github.com/jackc/puddle/v2@v2.2.2",
+            "golang.org/x/crypto@v0.57.0",
+            "golang.org/x/sync@v0.23.0",
+            "golang.org/x/sys@v0.48.0",
+            "golang.org/x/text@v0.42.0",
+            "stdlib@v1.27.5"
+          ],
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "stdlib@v1.27.5",
+          "Name": "stdlib",
+          "Identifier": {
+            "PURL": "pkg:golang/stdlib@v1.27.5",
+            "UID": "5a1fea230447fe00"
+          },
+          "Version": "v1.27.5",
+          "Relationship": "direct",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/pgpassfile@v1.0.0",
+          "Name": "github.com/jackc/pgpassfile",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+            "UID": "64b2d27557cf68ff"
+          },
+          "Version": "v1.0.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+          "Name": "github.com/jackc/pgservicefile",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+            "UID": "624d0fdb37c1fcaa"
+          },
+          "Version": "v0.0.0-20240606120523-5a60cdf6a761",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/pgx/v5@v5.11.0",
+          "Name": "github.com/jackc/pgx/v5",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/pgx/v5@v5.11.0",
+            "UID": "43fa60500c6087ed"
+          },
+          "Version": "v5.11.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "github.com/jackc/puddle/v2@v2.2.2",
+          "Name": "github.com/jackc/puddle/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+            "UID": "60b35820e39b86d8"
+          },
+          "Version": "v2.2.2",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "golang.org/x/crypto@v0.57.0",
+          "Name": "golang.org/x/crypto",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/crypto@v0.57.0",
+            "UID": "dda5764cfd153189"
+          },
+          "Version": "v0.57.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "golang.org/x/sync@v0.23.0",
+          "Name": "golang.org/x/sync",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sync@v0.23.0",
+            "UID": "ab1a70111aada54d"
+          },
+          "Version": "v0.23.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "golang.org/x/sys@v0.48.0",
+          "Name": "golang.org/x/sys",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sys@v0.48.0",
+            "UID": "49ab5ee847178ab9"
+          },
+          "Version": "v0.48.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        },
+        {
+          "ID": "golang.org/x/text@v0.42.0",
+          "Name": "golang.org/x/text",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/text@v0.42.0",
+            "UID": "31de29256aa5bdd8"
+          },
+          "Version": "v0.42.0",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "AnalyzedBy": "gobinary"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GO-2026-5932",
+          "PkgID": "golang.org/x/crypto@v0.57.0",
+          "PkgName": "golang.org/x/crypto",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/golang.org/x/crypto@v0.57.0",
+            "UID": "dda5764cfd153189"
+          },
+          "InstalledVersion": "v0.57.0",
+          "FixedVersion": "0.58.1-0.20261009181718-2f1f834330b2",
+          "Status": "fixed",
+          "Layer": {
+            "Digest": "sha256:2c5bed866ab508b77c0a9156a189b91dbf037a796e78fea96521c261ac021d5a",
+            "DiffID": "sha256:6e0719fc8d624496cba26b87adb43d6879a2282de9243ad0aa51db0faf99a95d"
+          },
+          "DataSource": {
+            "ID": "govulndb",
+            "Name": "The Go Vulnerability Database",
+            "URL": "https://pkg.go.dev/vuln/"
+          },
+          "Fingerprint": "sha256:a4a0a5911d12c2532316f21d45df7a2bbc0b418457fc978c18e03c018a2cc4ef",
+          "Title": "The golang.org/x/crypto/openpgp package is unmaintained, unsafe by design, and has known security issues",
+          "Description": "The golang.org/x/crypto/openpgp package is unsafe by design, has numerous known security issues, is not maintained, and should not be used.\n\nIf you are required to interoperate with OpenPGP systems and need a maintained package, consider github.com/ProtonMail/go-crypto/openpgp which is a maintained fork that aims to be a drop-in replacement for this package.",
+          "Severity": "UNKNOWN",
+          "References": [
+            "https://go.dev/issue/44226",
+            "https://go.dev/issue/81227",
+            "https://pkg.go.dev/vuln/GO-2026-5932"
+          ]
+        }
+      ]
+    }
+  ]
+}

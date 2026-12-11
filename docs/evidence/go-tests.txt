@@ -1,0 +1,76 @@
+?   	github.com/Kandler3/tutor-space/cmd/migrate	[no test files]
+?   	github.com/Kandler3/tutor-space/cmd/server	[no test files]
+=== RUN   TestJSONBoundary
+=== RUN   TestJSONBoundary/valid
+=== RUN   TestJSONBoundary/unknown
+=== RUN   TestJSONBoundary/trailing_object
+=== RUN   TestJSONBoundary/trailing_garbage
+=== RUN   TestJSONBoundary/empty
+=== RUN   TestJSONBoundary/array
+=== RUN   TestJSONBoundary/wrong_type
+=== RUN   TestJSONBoundary/duplicate_key
+=== RUN   TestJSONBoundary/case_alias
+=== RUN   TestJSONBoundary/invalid_utf8_body
+=== RUN   TestJSONBoundary/null
+=== RUN   TestJSONBoundary/large
+=== RUN   TestJSONBoundary/media_type
+--- PASS: TestJSONBoundary (0.00s)
+    --- PASS: TestJSONBoundary/valid (0.00s)
+    --- PASS: TestJSONBoundary/unknown (0.00s)
+    --- PASS: TestJSONBoundary/trailing_object (0.00s)
+    --- PASS: TestJSONBoundary/trailing_garbage (0.00s)
+    --- PASS: TestJSONBoundary/empty (0.00s)
+    --- PASS: TestJSONBoundary/array (0.00s)
+    --- PASS: TestJSONBoundary/wrong_type (0.00s)
+    --- PASS: TestJSONBoundary/duplicate_key (0.00s)
+    --- PASS: TestJSONBoundary/case_alias (0.00s)
+    --- PASS: TestJSONBoundary/invalid_utf8_body (0.00s)
+    --- PASS: TestJSONBoundary/null (0.00s)
+    --- PASS: TestJSONBoundary/large (0.00s)
+    --- PASS: TestJSONBoundary/media_type (0.00s)
+=== RUN   TestRegistrationBoundary
+=== RUN   TestRegistrationBoundary/admin
+=== RUN   TestRegistrationBoundary/uppercase_login
+=== RUN   TestRegistrationBoundary/sql_login
+=== RUN   TestRegistrationBoundary/short_login
+=== RUN   TestRegistrationBoundary/long_login
+=== RUN   TestRegistrationBoundary/short_password
+=== RUN   TestRegistrationBoundary/long_password
+=== RUN   TestRegistrationBoundary/invalid_utf8_password
+=== RUN   TestRegistrationBoundary/empty_name
+=== RUN   TestRegistrationBoundary/long_name
+=== RUN   TestRegistrationBoundary/control_name
+--- PASS: TestRegistrationBoundary (0.00s)
+    --- PASS: TestRegistrationBoundary/admin (0.00s)
+    --- PASS: TestRegistrationBoundary/uppercase_login (0.00s)
+    --- PASS: TestRegistrationBoundary/sql_login (0.00s)
+    --- PASS: TestRegistrationBoundary/short_login (0.00s)
+    --- PASS: TestRegistrationBoundary/long_login (0.00s)
+    --- PASS: TestRegistrationBoundary/short_password (0.00s)
+    --- PASS: TestRegistrationBoundary/long_password (0.00s)
+    --- PASS: TestRegistrationBoundary/invalid_utf8_password (0.00s)
+    --- PASS: TestRegistrationBoundary/empty_name (0.00s)
+    --- PASS: TestRegistrationBoundary/long_name (0.00s)
+    --- PASS: TestRegistrationBoundary/control_name (0.00s)
+=== RUN   TestIntegrationAuthenticationLifecycle
+--- PASS: TestIntegrationAuthenticationLifecycle (0.42s)
+=== RUN   TestPublicHealthAndUnauthenticatedRoutes
+--- PASS: TestPublicHealthAndUnauthenticatedRoutes (0.02s)
+=== RUN   TestAuthorizationHeaderBoundary
+--- PASS: TestAuthorizationHeaderBoundary (0.00s)
+=== RUN   TestAuthenticationWorkIsBounded
+--- PASS: TestAuthenticationWorkIsBounded (0.02s)
+PASS
+ok  	github.com/Kandler3/tutor-space/internal/api	0.669s
+=== RUN   TestPasswordHashRoundTripAndSalt
+--- PASS: TestPasswordHashRoundTripAndSalt (0.13s)
+=== RUN   TestPasswordHashRejectsUntrustedParameters
+--- PASS: TestPasswordHashRejectsUntrustedParameters (0.03s)
+=== RUN   TestOpaqueSessionToken
+--- PASS: TestOpaqueSessionToken (0.00s)
+=== RUN   TestGeneratedUserID
+--- PASS: TestGeneratedUserID (0.00s)
+PASS
+ok  	github.com/Kandler3/tutor-space/internal/auth	0.472s
+?   	github.com/Kandler3/tutor-space/internal/store	[no test files]
+?   	github.com/Kandler3/tutor-space/migrations	[no test files]

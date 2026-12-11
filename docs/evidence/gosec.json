@@ -1,0 +1,28 @@
+{
+  "Golang errors": {},
+  "Issues": [
+    {
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "cwe": {
+        "id": "117",
+        "url": "https://cwe.mitre.org/data/definitions/117.html"
+      },
+      "rule_id": "G706",
+      "details": "Log injection via taint analysis: log.Printf",
+      "file": "cmd/migrate/main.go",
+      "code": "47: \t}\n48: \tlog.Printf(\"migrations complete: %d applied\", len(results))\n49: \treturn nil\n",
+      "line": "48",
+      "column": "12",
+      "nosec": false,
+      "suppressions": null
+    }
+  ],
+  "Stats": {
+    "files": 14,
+    "lines": 1003,
+    "nosec": 0,
+    "found": 1
+  },
+  "GosecVersion": "dev"
+}

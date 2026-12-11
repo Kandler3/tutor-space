@@ -1,0 +1,8 @@
+test_booking_contention_and_stale_cancel (__main__.DomainTest.test_booking_contention_and_stale_cancel) ... ok
+test_concurrent_review_and_replacement (__main__.DomainTest.test_concurrent_review_and_replacement) ... ok
+test_submission_revision_and_link_history (__main__.DomainTest.test_submission_revision_and_link_history) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.424s
+
+OK
