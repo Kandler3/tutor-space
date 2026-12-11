@@ -1,0 +1,24 @@
+name: Test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    env:
+      POSTGRES_PASSWORD: local_ci_fixture
+      TEST_DATABASE_URL: postgres://tutorspace:local_ci_fixture@127.0.0.1:55432/tutorspace?sslmode=disable
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.27.x'
+      - run: docker compose --profile check up --build -d
+      - run: |
+          curl --retry 20 --retry-all-errors --retry-delay 1 --max-time 3 -fsS http://127.0.0.1:8080/readyz
+          curl --retry 20 --retry-all-errors --retry-delay 1 --max-time 3 -fsS http://127.0.0.1:8081/readyz
+          go vet ./...
+          go test -race -count=1 ./...
+          python3 scripts/domain_test.py
+      - if: always()
+        run: docker compose --profile check down -v

@@ -47,7 +47,7 @@ func (s *Store) Close() { s.pool.Close() }
 
 func (s *Store) Ready(ctx context.Context) error {
 	var ready bool
-	err := s.pool.QueryRow(ctx, `SELECT to_regclass('public.users') IS NOT NULL AND to_regclass('public.sessions') IS NOT NULL`).Scan(&ready)
+	err := s.pool.QueryRow(ctx, `SELECT to_regclass('public.users') IS NOT NULL AND to_regclass('public.sessions') IS NOT NULL AND to_regclass('public.links') IS NOT NULL AND to_regclass('public.slots') IS NOT NULL AND to_regclass('public.bookings') IS NOT NULL AND to_regclass('public.homework') IS NOT NULL`).Scan(&ready)
 	if err != nil {
 		return err
 	}

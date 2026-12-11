@@ -25,8 +25,8 @@ func TestPublicHealthAndUnauthenticatedRoutes(t *testing.T) {
 		{http.MethodPost, "/api/logout", "", 401},
 		{http.MethodPost, "/api/register", `{"login":"alice","password":"long-enough-password","name":"Alice","role":"admin"}`, 400},
 		{http.MethodPost, "/api/register", `{"login":"alice","password":"long-enough-password","name":"Alice","role":"student","id":"chosen-id"}`, 400},
-		{http.MethodGet, "/api/homework", "", 404},
-		{http.MethodGet, "/api/bookings", "", 404},
+		{http.MethodGet, "/api/homework", "", 401},
+		{http.MethodGet, "/api/bookings", "", 401},
 	} {
 		r := httptest.NewRequest(tc.method, tc.path, strings.NewReader(tc.body))
 		r.Header.Set("Content-Type", "application/json")
