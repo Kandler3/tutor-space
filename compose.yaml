@@ -16,6 +16,7 @@ services:
       retries: 15
 
   migrate:
+    pull_policy: never
     image: ${TUTORSPACE_IMAGE:-tutorspace:local}
     build: .
     command: ["/migrate"]
@@ -30,6 +31,7 @@ services:
       db:
         condition: service_healthy
   api:
+    pull_policy: never
     image: ${TUTORSPACE_IMAGE:-tutorspace:local}
     environment: *app_env
     ports:
@@ -39,6 +41,7 @@ services:
         condition: service_completed_successfully
   api2:
     profiles: [check]
+    pull_policy: never
     image: ${TUTORSPACE_IMAGE:-tutorspace:local}
     environment: *app_env
     ports:
